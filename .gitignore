@@ -1,0 +1,16 @@
+# Ignore MySQL Connector JAR
+lib/mysql-connector-*.jar
+
+# VS Code files
+.vscode/
+
+# Java temporary files
+*.class
+*.log
+
+# OS-specific
+Thumbs.db
+.DS_Store
+
+# OneDrive temp
+*~*
